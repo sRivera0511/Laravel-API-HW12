@@ -13,8 +13,8 @@ This project is a REST API built with Laravel that allows managing movie/series 
 - MySQL
 
 ## Subject Information
-Homework 12
-Web Application Design
+-Homework 12
+-Web Application Design
 
 ## Author
 Sebastián Rivera Gutiérrez
